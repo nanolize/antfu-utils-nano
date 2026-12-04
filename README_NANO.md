@@ -1,15 +1,15 @@
 # antfu-utils-nano
 
-[![nanolized by nanolize](https://img.shields.io/badge/nanolized_by-nanolize-76B900?style=flat&labelColor=050607)](https://nanolize.github.io/nanolize-project-page/)
+[![nanolized by nanolize](https://img.shields.io/badge/nanolized_by-nanolize-76B900?style=flat&labelColor=050607)](https://nvlabs.github.io/nanolize/)
 [![Upstream](https://img.shields.io/badge/upstream-antfu%2Futils%4091f8cf73-050607?style=flat&labelColor=16181B)](https://github.com/antfu/utils/tree/91f8cf73bebddae8f7ebcac82e47c9bcba9805e2)
 [![Source Tokens](https://img.shields.io/badge/source_tokens-%E2%88%9247.6%25-76B900?style=flat&labelColor=050607)](#2-size--scope-breakdown)
 [![Behavior Checks](https://img.shields.io/badge/behavior_checks-18%2F18_pass-76B900?style=flat&labelColor=050607)](#3-verification--benchmarks)
 [![License](https://img.shields.io/badge/license-MIT-4C7614?style=flat&labelColor=050607)](LICENSE)
-[![Verification Demo](https://img.shields.io/badge/demo-verification_report-76B900?style=flat&labelColor=050607)](https://nanolize.github.io/nanolize-project-page/results/antfu-utils/)
+[![Verification Demo](https://img.shields.io/badge/demo-verification_report-76B900?style=flat&labelColor=050607)](https://nvlabs.github.io/nanolize/results/antfu-utils/)
 
-A [*nanolize*](https://nanolize.github.io/nanolize-project-page/) rewrite of [`antfu/utils`](https://github.com/antfu/utils/tree/91f8cf73bebddae8f7ebcac82e47c9bcba9805e2) (`@antfu/utils`) at commit `91f8cf73` — **47.6% fewer source tokens** (**−49.5%** across in-scope source & config), keeping **20 / 22 capabilities** (`scope=core`) and passing all **18 / 18 frozen behavior checks** and **5 / 5 installation checks**.
+A [*nanolize*](https://nvlabs.github.io/nanolize/) rewrite of [`antfu/utils`](https://github.com/antfu/utils/tree/91f8cf73bebddae8f7ebcac82e47c9bcba9805e2) (`@antfu/utils`) at commit `91f8cf73` — **47.6% fewer source tokens** (**−49.5%** across in-scope source & config), keeping **20 / 22 capabilities** (`scope=core`) and passing all **18 / 18 frozen behavior checks** and **5 / 5 installation checks**.
 
-> The original upstream README is preserved in [`README.md`](README.md). To inspect the exact rewrite diff against the upstream snapshot, run `git diff HEAD~1 HEAD`.
+> The original upstream README is preserved in [`README.md`](README.md). To inspect the exact rewrite diff against the upstream snapshot, run `git diff c12c92f3 d01a71fa` (the upstream snapshot and the rewrite, the first two commits of this repository).
 
 ---
 
@@ -21,7 +21,7 @@ A [*nanolize*](https://nanolize.github.io/nanolize-project-page/) rewrite of [`a
 | **Base Commit** | [`91f8cf73bebddae8f7ebcac82e47c9bcba9805e2`](https://github.com/antfu/utils/tree/91f8cf73bebddae8f7ebcac82e47c9bcba9805e2) (`91f8cf73`) |
 | **License** | MIT License ([`LICENSE`](LICENSE)) |
 | **Domain / Language** | Common JavaScript/TypeScript utilities · TypeScript |
-| **Scope** | `core` — **20 / 22** capabilities retained & verified (`2` dropped: `lint`, `vendor`) |
+| **Scope** | `Selected` (`scope=core`) — **20 / 22** capabilities retained & verified (`2` dropped: `lint`, `vendor`) |
 | **In-Scope Size (source & config)** | `8,087 → 4,082` tokens (**−49.5%**, 50.48% retained) |
 | **Source-Only Size (excl. kept)** | `7,203 → 3,775` tokens (**−47.6%**, 52.41% retained) · `906 → 378` lines (**−58.3%**) · `15 → 9` rewritten/dropped files |
 | **Kept Verbatim** | `2` files · `1,394` tokens (`src/p.ts`, `src/promise.ts` — byte-identical to upstream) |
@@ -29,8 +29,9 @@ A [*nanolize*](https://nanolize.github.io/nanolize-project-page/) rewrite of [`a
 | **Installation Checks** | **5 / 5 passed** (build, typecheck, import) |
 | **Performance Criteria** | Not measured (`performance=off`) |
 | **Run Status** | `succeeded` (no gaps; see [Section 4](#4-verification-scope--known-gaps)) |
+| **Run Cost & Wall Time** | `$35.43` · `38min` |
 | **Harness & Agent** | *nanolize* (`main@e79de5dd`, v0.8.0) · Claude Fable 5.2 (`effort=high`, `scope=core`, `unattended=on`, `pair=on`, `parallel=on`, `untested=rewrite`) · `2026-12-02` |
-| **Interactive Demo** | [nanolize.github.io/nanolize-project-page/results/antfu-utils/](https://nanolize.github.io/nanolize-project-page/results/antfu-utils/) |
+| **Interactive Demo** | [nvlabs.github.io/nanolize/results/antfu-utils/](https://nvlabs.github.io/nanolize/results/antfu-utils/) |
 
 ---
 
@@ -63,10 +64,11 @@ Measured across source and configuration files (excluding tests; tiktoken `cl100
 | **Frozen behavior checks** | **18 / 18 pass** | `152` test cases across upstream Vitest tests and `7` designed contract test files |
 | **Installation checks** | **5 / 5 pass** | Package builds (`unbuild`), type-checks (`tsc --noEmit`), and imports cleanly |
 | **Performance criteria** | Not measured | `performance=off` for the 2026-12-02 benchmark batch |
+| **Run cost & wall time** | `$35.43` · `38min` | End-to-end *nanolize* rewrite run |
 
 ### 3.2 Post-Delivery Equivalence Reference
 
-- The interactive demo at [nanolize.github.io/nanolize-project-page/results/antfu-utils/](https://nanolize.github.io/nanolize-project-page/results/antfu-utils/) verifies **6 / 6 byte-identical** outputs on arrays, objects, deep merge, string helpers, math & type guards, and seeded shuffle/random strings against upstream commit `91f8cf73`.
+- The interactive demo at [nvlabs.github.io/nanolize/results/antfu-utils/](https://nvlabs.github.io/nanolize/results/antfu-utils/) verifies **6 / 6 byte-identical** outputs on arrays, objects, deep merge, string helpers, math & type guards, and seeded shuffle/random strings against upstream commit `91f8cf73`.
 
 ---
 
@@ -133,15 +135,15 @@ pnpm run typecheck
 - **Scoped to core**: `src/vendor.ts` (`vendor` capability) and `eslint.config.mjs` (`lint` capability) were omitted under `scope=core`.
 - **Non-functional repo files trimmed**: `.github/`, `.vscode/`, `CONTRIBUTING.md`, and `docs/` were removed during nanolization.
 - **Preserved documentation**: Upstream [`README.md`](README.md) is kept at the repository root with a top notice linking here, and [`LICENSE`](LICENSE) is preserved verbatim.
-- **Inspecting exact changes**: Commit 1 (`HEAD~1`) is the unmodified upstream snapshot at `91f8cf73`; Commit 2 (`HEAD`) applies the nanolized rewrite and documentation.
+- **Inspecting exact changes**: Commit 1 (`c12c92f3`) is the unmodified upstream snapshot at `91f8cf73`; Commit 2 (`d01a71fa`) applies the nanolized rewrite and documentation. Later commits change this document only.
 
 ---
 
 ## 7. About *nanolize*, License & Citation
 
-[*nanolize*](https://nanolize.github.io/nanolize-project-page/) rewrites a repository from scratch into a nano one — cutting code tokens while preserving selected behaviors under frozen verification.
+[*nanolize*](https://nvlabs.github.io/nanolize/) rewrites a repository from scratch into a nano one — cutting code tokens while preserving selected behaviors under frozen verification.
 
-- **Project Page**: [nanolize.github.io/nanolize-project-page/](https://nanolize.github.io/nanolize-project-page/)
+- **Project Page**: [nvlabs.github.io/nanolize/](https://nvlabs.github.io/nanolize/)
 - **Documentation**: [ggeeyyi.github.io/nanolize-docs/](https://ggeeyyi.github.io/nanolize-docs/)
 - **Organization**: [github.com/nanolize](https://github.com/nanolize)
 
