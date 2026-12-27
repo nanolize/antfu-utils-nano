@@ -27,7 +27,7 @@ A [*nanolize*](https://nvlabs.github.io/nanolize/) rewrite of [`antfu/utils`](ht
 | **Kept Verbatim** | `2` files · `1,394` tokens (`src/p.ts`, `src/promise.ts` — byte-identical to upstream) |
 | **Behavior Checks** | **18 / 18 passed** (`152` test cases; `7` designed test files included under `tests/nanolize_contracts/`) |
 | **Installation Checks** | **5 / 5 passed** (build, typecheck, import) |
-| **Performance Criteria** | Not measured (`performance=off`) |
+| **Performance Criteria** | Not measured |
 | **Run Status** | `succeeded` (no gaps; see [Section 4](#4-verification-scope--known-gaps)) |
 | **Rewrite cost and wall time** | `$35.43` · `38min` |
 | **Interactive Demo** | [nvlabs.github.io/nanolize/results/antfu-utils/](https://nvlabs.github.io/nanolize/results/antfu-utils/) |
@@ -62,7 +62,7 @@ Measured across source and configuration files (excluding tests; tiktoken `cl100
 |---|---|---|
 | **Frozen behavior checks** | **18 / 18 pass** | `152` test cases across upstream Vitest tests and `7` designed contract test files |
 | **Installation checks** | **5 / 5 pass** | Package builds (`unbuild`), type-checks (`tsc --noEmit`), and imports cleanly |
-| **Performance criteria** | Not measured | `performance=off` for the 2026-12-02 benchmark batch |
+| **Performance criteria** | Not measured | The rewrite checks did not measure speed. |
 
 ### 3.2 Post-Delivery Equivalence Reference
 
@@ -76,7 +76,7 @@ Measured across source and configuration files (excluding tests; tiktoken `cl100
 
 - **Run status**: `succeeded` (`0` recorded gaps; all `20 / 20` selected capabilities verified after test design added `7` test files for `base`, `equal`, `guards`, `time`, and `types`).
 - **Scope (`core`)**: Two capabilities (`lint`, `vendor` — throttle/debounce) were intentionally excluded from this core edition.
-- **No performance checks**: Run executed with `performance=off`.
+- **Performance** — The verification suite did not measure performance.
 - **Advisory size target**: Job-reported whole-baseline ratio met the 50% target (`49.23%`); on strictly in-scope files alone, retained size is `50.48%` (`−49.5%`).
 
 ---
