@@ -29,8 +29,7 @@ A [*nanolize*](https://nvlabs.github.io/nanolize/) rewrite of [`antfu/utils`](ht
 | **Installation Checks** | **5 / 5 passed** (build, typecheck, import) |
 | **Performance Criteria** | Not measured (`performance=off`) |
 | **Run Status** | `succeeded` (no gaps; see [Section 4](#4-verification-scope--known-gaps)) |
-| **Run Cost & Wall Time** | `$35.43` · `38min` |
-| **Harness & Agent** | *nanolize* (`main@e79de5dd`, v0.8.0) · Claude Fable 5.2 (`effort=high`, `scope=core`, `unattended=on`, `pair=on`, `parallel=on`, `untested=rewrite`) · `2026-12-02` |
+| **Rewrite cost and wall time** | `$35.43` · `38min` |
 | **Interactive Demo** | [nvlabs.github.io/nanolize/results/antfu-utils/](https://nvlabs.github.io/nanolize/results/antfu-utils/) |
 
 ---
@@ -64,7 +63,6 @@ Measured across source and configuration files (excluding tests; tiktoken `cl100
 | **Frozen behavior checks** | **18 / 18 pass** | `152` test cases across upstream Vitest tests and `7` designed contract test files |
 | **Installation checks** | **5 / 5 pass** | Package builds (`unbuild`), type-checks (`tsc --noEmit`), and imports cleanly |
 | **Performance criteria** | Not measured | `performance=off` for the 2026-12-02 benchmark batch |
-| **Run cost & wall time** | `$35.43` · `38min` | End-to-end *nanolize* rewrite run |
 
 ### 3.2 Post-Delivery Equivalence Reference
 
